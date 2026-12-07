@@ -13,7 +13,7 @@ runtime: node
 language: TypeScript
 framework: Cloudflare Workers + Node.js (monorepo)
 package_manager: pnpm
-node_version: 26
+node_version: 24
 ```
 
 - Source code lives in: `packages/*/src/`
@@ -29,7 +29,7 @@ install: pnpm install --frozen-lockfile
 typecheck: pnpm run typecheck
 lint: pnpm run lint
 test: pnpm test
-test_single: node --test <file>
+test_single: pnpm exec vp test <file>
 test_coverage: pnpm test
 coverage_output: coverage/lcov.info
 ```
